@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El DOM explicado fácil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <aside>
+        <h1>El DOM</h1>
+
+        <nav>
+            <a href="#definicion">Definición</a>
+            <a href="#caracteristicas">Características</a>
+            <a href="#objetivos">Objetivos</a>
+            <a href="#referencias">Referencias</a>
+        </nav>
+    </aside>
+
+    <main>
+
+        <header>
+            <h2 class="titulo-principal">¿Qué es el DOM?</h2>
+
+            <p>
+                Una explicación sencilla para quienes recién empiezan en desarrollo web.
+            </p>
+        </header>
+
+        <section id="definicion">
+
+            <h2>1. Definición</h2>
+
+            <p>
+                El DOM (Document Object Model) es como un mapa que crea el navegador
+                cuando lee una página HTML. Convierte el documento en un árbol donde
+                cada etiqueta representa un nodo. Gracias al DOM, JavaScript puede
+                acceder y modificar cualquier parte de la página.
+            </p>
+
+        </section>
+
+        <section id="caracteristicas">
+
+            <h2>2. Características principales</h2>
+
+            <ul>
+                <li><strong>Organización en árbol:</strong> todos los elementos están relacionados.</li>
+                <li><strong>Actualización dinámica:</strong> permite cambiar el contenido sin recargar la página.</li>
+                <li><strong>Interacción:</strong> funciona junto con JavaScript.</li>
+            </ul>
+
+            <h3>Comparación</h3>
+
+            <table>
+
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Usando el DOM</th>
+                    <th>Sin usar el DOM</th>
+                </tr>
+
+                <tr>
+                    <td>Actualizar contenido</td>
+                    <td>Se cambia al instante</td>
+                    <td>Se recarga la página</td>
+                </tr>
+
+                <tr>
+                    <td>Interacción</td>
+                    <td>Responde al usuario</td>
+                    <td>La página es estática</td>
+                </tr>
+
+                <tr>
+                    <td>Velocidad</td>
+                    <td>Más rápida</td>
+                    <td>Más lenta</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <section id="objetivos">
+
+            <h2>3. Objetivos y para qué sirve</h2>
+
+            <p>
+                El DOM permite que una página web sea interactiva y responda a las
+                acciones del usuario.
+            </p>
+
+            <ul>
+                <li>Detectar clics.</li>
+                <li>Modificar texto.</li>
+                <li>Cambiar colores.</li>
+                <li>Agregar o eliminar elementos.</li>
+            </ul>
+
+            <h3>Tipos de nodos</h3>
+
+            <table>
+
+                <tr>
+                    <th>Tipo</th>
+                    <th>Representa</th>
+                    <th>Ejemplo</th>
+                </tr>
+
+                <tr>
+                    <td>Elemento</td>
+                    <td>Etiqueta HTML</td>
+                    <td>&lt;p&gt;, &lt;div&gt;, &lt;h1&gt;</td>
+                </tr>
+
+                <tr>
+                    <td>Texto</td>
+                    <td>Contenido</td>
+                    <td>"Hola mundo"</td>
+                </tr>
+
+                <tr>
+                    <td>Atributo</td>
+                    <td>Información adicional</td>
+                    <td>class="card"</td>
+                </tr>
+
+            </table>
+
+            <h3>Ejemplos</h3>
+
+            <ol>
+                <li>Mostrar un menú.</li>
+                <li>Validar un formulario.</li>
+                <li>Cambiar una imagen.</li>
+                <li>Agregar elementos a una lista.</li>
+            </ol>
+
+        </section>
+
+        <section id="referencias">
+
+            <h2>Referencia</h2>
+
+            <p>
+                Escarcena, M. <em>Programación de Páginas Web con JavaScript y PHP</em>.
+            </p>
+
+        </section>
+
+        <footer>
+            <p>© 2026 - Trabajo sobre el DOM</p>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

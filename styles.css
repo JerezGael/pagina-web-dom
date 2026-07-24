@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef7ee;
+    color:#1d3b1d;
+    display:flex;
+}
+
+/* MENÚ LATERAL */
+
+aside{
+    width:220px;
+    background:#2e7d32;
+    padding:20px;
+    min-height:100vh;
+}
+
+aside h1{
+    color:white;
+    margin-bottom:25px;
+}
+
+aside nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+    margin-bottom:8px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+aside nav a:hover{
+    background:#66bb6a;
+}
+
+/* CONTENIDO */
+
+main{
+    flex:1;
+    width:100%;
+    padding:30px;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:#4caf50;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+.titulo-principal{
+    color:white;
+    font-size:32px;
+    margin:0;
+}
+
+header p{
+    color:white;
+    margin-top:10px;
+}
+
+/* SECCIONES */
+
+section{
+    background:white;
+    margin-bottom:25px;
+    padding:20px;
+    border-radius:10px;
+    border-left:6px solid #4caf50;
+}
+
+h2{
+    color:#2e7d32;
+}
+
+h3{
+    color:#43a047;
+}
+
+/* TABLAS */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#43a047;
+    color:white;
+}
+
+th,td{
+    border:1px solid #bdbdbd;
+    padding:10px;
+    text-align:left;
+}
+
+tr:nth-child(even){
+    background:#f3f8f3;
+}
+
+/* LISTAS */
+
+ul li,
+ol li{
+    margin-bottom:8px;
+}
+
+/* PIE */
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+    margin-top:20px;
+}
